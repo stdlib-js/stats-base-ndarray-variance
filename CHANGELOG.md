@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-15)
+## Unreleased (2026-12-17)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`10e5684`](https://github.com/stdlib-js/stdlib/commit/10e5684d70a95a4670ff887965fcf0927df11cb0) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/variance` [(#17568)](https://github.com/stdlib-js/stdlib/pull/17568) _(by Kartik)_
 -   [`b43b02f`](https://github.com/stdlib-js/stdlib/commit/b43b02f9fd07945537028912b11e97858eee4ef6) - **chore:** modernize examples and benchmarks _(by Athan Reines)_
 
 </details>
@@ -24,9 +25,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Kartik
 
 </section>
 
